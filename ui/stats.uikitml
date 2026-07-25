@@ -1,0 +1,37 @@
+<panel>
+  <style>
+    .root {
+      flex-direction: column; align-items: center; padding: 16; gap: 8;
+      background-color: rgba(0, 10, 21, 0.95);
+      border-radius: 12; border-color: #00ffff; border-width: 2; width: 400;
+    }
+    .title { font-size: 20; color: #00ffff; }
+    .row { flex-direction: row; gap: 20; }
+    .col { flex-direction: column; align-items: center; }
+    .lbl { font-size: 10; color: #666688; }
+    .section { font-size: 14; color: #888888; }
+    .btn { font-size: 14; color: #888888; background-color: #001a22; padding: 6; border-radius: 6; border-color: #333344; border-width: 1; width: 120; text-align: center; }
+  </style>
+  <container class="root">
+    <text class="title">STATISTICS</text>
+    <container class="row">
+      <container class="col"><text class="lbl">Games</text><text style="font-size: 18; color: #00ffff;" name="s-played">0</text></container>
+      <container class="col"><text class="lbl">Best Score</text><text style="font-size: 18; color: #ffcc00;" name="s-best">0</text></container>
+      <container class="col"><text class="lbl">Best Level</text><text style="font-size: 18; color: #00ff88;" name="s-level">0</text></container>
+      <container class="col"><text class="lbl">Best Chain</text><text style="font-size: 18; color: #ffaa00;" name="s-chain">0</text></container>
+    </container>
+    <container class="row">
+      <container class="col"><text class="lbl">Total Gems</text><text style="font-size: 16; color: #ff00ff;" name="s-gems">0</text></container>
+      <container class="col"><text class="lbl">Total Lines</text><text style="font-size: 16; color: #00ffff;" name="s-lines">0</text></container>
+      <container class="col"><text class="lbl">Total Score</text><text style="font-size: 16; color: #ffcc00;" name="s-total">0</text></container>
+    </container>
+    <text class="section">Mode Best Scores</text>
+    <container class="row">
+      <container class="col"><text class="lbl">Classic</text><text style="font-size: 14; color: #aaaacc;" name="s-classic">0</text></container>
+      <container class="col"><text class="lbl">Speed</text><text style="font-size: 14; color: #aaaacc;" name="s-speed">0</text></container>
+      <container class="col"><text class="lbl">Zen</text><text style="font-size: 14; color: #aaaacc;" name="s-zen">0</text></container>
+      <container class="col"><text class="lbl">Challenge</text><text style="font-size: 14; color: #aaaacc;" name="s-challenge">0</text></container>
+    </container>
+    <text class="btn" name="btn-close-stats">Close</text>
+  </container>
+</panel>

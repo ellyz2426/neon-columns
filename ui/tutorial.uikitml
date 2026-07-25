@@ -1,0 +1,37 @@
+<panel>
+  <style>
+    .root {
+      flex-direction: column; align-items: center; padding: 16; gap: 4;
+      background-color: rgba(0, 10, 21, 0.95);
+      border-radius: 12; border-color: #00ffff; border-width: 2; width: 400;
+    }
+    .title { font-size: 20; color: #00ffff; }
+    .section { font-size: 14; color: #00ffff; margin-top: 8; }
+    .tip-section { font-size: 14; color: #ffcc00; margin-top: 8; }
+    .desc { font-size: 12; color: #aaaacc; }
+    .ctrl { font-size: 11; color: #aaaacc; }
+    .btn { font-size: 14; color: #888888; background-color: #001a22; padding: 6; border-radius: 6; border-color: #333344; border-width: 1; width: 120; text-align: center; margin-top: 8; }
+  </style>
+  <container class="root">
+    <text class="title">HOW TO PLAY</text>
+    <text class="desc">Columns fall from above with 3 colored gems.</text>
+    <text class="desc">Match 3+ gems of the same color in a row</text>
+    <text class="desc">horizontally, vertically, or diagonally!</text>
+    <text class="section">Controls</text>
+    <text class="ctrl">Left/Right or A/D - Move column</text>
+    <text class="ctrl">Up or W - Rotate gem order</text>
+    <text class="ctrl">Down or S - Soft drop</text>
+    <text class="ctrl">Space - Hard drop</text>
+    <text class="ctrl">Esc or P - Pause</text>
+    <text class="section">VR Controls</text>
+    <text class="ctrl">Thumbstick Left/Right - Move</text>
+    <text class="ctrl">Thumbstick Up or A/Trigger - Rotate</text>
+    <text class="ctrl">Thumbstick Down - Soft drop</text>
+    <text class="ctrl">B - Hard drop / X - Pause</text>
+    <text class="tip-section">Tips</text>
+    <text class="ctrl">Chain reactions multiply your score!</text>
+    <text class="ctrl">Magic Jewels appear every 30 pieces</text>
+    <text class="ctrl">and clear all gems of one color.</text>
+    <text class="btn" name="btn-close-tutorial">Close</text>
+  </container>
+</panel>

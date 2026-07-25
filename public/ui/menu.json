@@ -1,0 +1,582 @@
+{
+  "element": {
+    "sourceTag": "panel",
+    "type": "custom",
+    "children": [
+      {
+        "sourceTag": "container",
+        "type": "custom",
+        "children": [
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "NEON COLUMNS"
+            ],
+            "properties": {
+              "class": "title"
+            },
+            "dataUid": "uid-3"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Falling Gem Puzzle"
+            ],
+            "properties": {
+              "class": "subtitle"
+            },
+            "dataUid": "uid-4"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Best: 0"
+            ],
+            "properties": {
+              "class": "subtitle",
+              "name": "best-score"
+            },
+            "dataUid": "uid-5"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [],
+            "properties": {
+              "class": "spacer"
+            },
+            "dataUid": "uid-6"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Classic"
+            ],
+            "properties": {
+              "class": "btn-mode",
+              "name": "btn-classic"
+            },
+            "dataUid": "uid-7"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Speed (120s)"
+            ],
+            "properties": {
+              "class": "btn-mode",
+              "name": "btn-speed"
+            },
+            "dataUid": "uid-8"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Zen"
+            ],
+            "properties": {
+              "class": "btn-mode",
+              "name": "btn-zen"
+            },
+            "dataUid": "uid-9"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Challenge"
+            ],
+            "properties": {
+              "class": "btn-mode",
+              "name": "btn-challenge"
+            },
+            "dataUid": "uid-10"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [],
+            "properties": {
+              "class": "spacer"
+            },
+            "dataUid": "uid-11"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "Easy"
+                ],
+                "properties": {
+                  "class": "btn-diff",
+                  "name": "diff-easy"
+                },
+                "dataUid": "uid-13"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "Medium"
+                ],
+                "properties": {
+                  "class": "btn-diff",
+                  "name": "diff-medium"
+                },
+                "dataUid": "uid-14"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "Hard"
+                ],
+                "properties": {
+                  "class": "btn-diff",
+                  "name": "diff-hard"
+                },
+                "dataUid": "uid-15"
+              }
+            ],
+            "properties": {
+              "class": "diff-row"
+            },
+            "dataUid": "uid-12"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [],
+            "properties": {
+              "class": "spacer"
+            },
+            "dataUid": "uid-16"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Settings"
+            ],
+            "properties": {
+              "class": "btn",
+              "name": "btn-settings"
+            },
+            "dataUid": "uid-17"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Statistics"
+            ],
+            "properties": {
+              "class": "btn",
+              "name": "btn-stats"
+            },
+            "dataUid": "uid-18"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Achievements"
+            ],
+            "properties": {
+              "class": "btn",
+              "name": "btn-achievements"
+            },
+            "dataUid": "uid-19"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "How to Play"
+            ],
+            "properties": {
+              "class": "btn",
+              "name": "btn-tutorial"
+            },
+            "dataUid": "uid-20"
+          }
+        ],
+        "properties": {
+          "class": "root"
+        },
+        "dataUid": "uid-2"
+      }
+    ],
+    "properties": {},
+    "dataUid": "uid-1"
+  },
+  "classes": {
+    "root": {
+      "content": {
+        "flexDirection": "column",
+        "alignItems": "center",
+        "padding": "16",
+        "gap": "10",
+        "backgroundColor": "rgba(0, 10, 21, 0.95)",
+        "borderRadius": 12,
+        "borderColor": "#00ffff",
+        "borderWidth": "2",
+        "width": "400"
+      }
+    },
+    "title": {
+      "content": {
+        "fontSize": "28",
+        "color": "#00ffff"
+      }
+    },
+    "subtitle": {
+      "content": {
+        "fontSize": "13",
+        "color": "#888888"
+      }
+    },
+    "spacer": {
+      "content": {
+        "height": "8"
+      }
+    },
+    "diff-row": {
+      "content": {
+        "flexDirection": "row",
+        "gap": "8"
+      }
+    },
+    "btn-mode": {
+      "content": {
+        "fontSize": "18",
+        "color": "#00ffff",
+        "backgroundColor": "#002233",
+        "padding": "10",
+        "borderRadius": 8,
+        "borderWidth": "1",
+        "borderColor": "#00ffff",
+        "width": "220",
+        "textAlign": "center"
+      }
+    },
+    "btn-diff": {
+      "content": {
+        "fontSize": "12",
+        "color": "#888888",
+        "backgroundColor": "#001a22",
+        "padding": "6",
+        "borderRadius": 6,
+        "borderWidth": "1",
+        "borderColor": "#333344",
+        "width": "80",
+        "textAlign": "center"
+      }
+    },
+    "btn": {
+      "content": {
+        "fontSize": "15",
+        "color": "#00ccaa",
+        "backgroundColor": "#001a22",
+        "padding": "8",
+        "borderRadius": 6,
+        "borderWidth": "1",
+        "borderColor": "#004444",
+        "width": "220",
+        "textAlign": "center"
+      }
+    }
+  },
+  "ranges": {
+    "uid-1": {
+      "start": {
+        "line": 0,
+        "column": 0
+      },
+      "end": {
+        "line": 57,
+        "column": 8
+      }
+    },
+    "root": {
+      "start": {
+        "line": 2,
+        "column": 4
+      },
+      "end": {
+        "line": 2,
+        "column": 9
+      }
+    },
+    "title": {
+      "start": {
+        "line": 13,
+        "column": 4
+      },
+      "end": {
+        "line": 13,
+        "column": 10
+      }
+    },
+    "subtitle": {
+      "start": {
+        "line": 14,
+        "column": 4
+      },
+      "end": {
+        "line": 14,
+        "column": 13
+      }
+    },
+    "spacer": {
+      "start": {
+        "line": 15,
+        "column": 4
+      },
+      "end": {
+        "line": 15,
+        "column": 11
+      }
+    },
+    "diff-row": {
+      "start": {
+        "line": 16,
+        "column": 4
+      },
+      "end": {
+        "line": 16,
+        "column": 13
+      }
+    },
+    "btn-mode": {
+      "start": {
+        "line": 17,
+        "column": 4
+      },
+      "end": {
+        "line": 17,
+        "column": 13
+      }
+    },
+    "btn-diff": {
+      "start": {
+        "line": 23,
+        "column": 4
+      },
+      "end": {
+        "line": 23,
+        "column": 13
+      }
+    },
+    "btn": {
+      "start": {
+        "line": 29,
+        "column": 4
+      },
+      "end": {
+        "line": 29,
+        "column": 8
+      }
+    },
+    "uid-2": {
+      "start": {
+        "line": 36,
+        "column": 2
+      },
+      "end": {
+        "line": 56,
+        "column": 14
+      }
+    },
+    "uid-3": {
+      "start": {
+        "line": 37,
+        "column": 4
+      },
+      "end": {
+        "line": 37,
+        "column": 43
+      }
+    },
+    "uid-4": {
+      "start": {
+        "line": 38,
+        "column": 4
+      },
+      "end": {
+        "line": 38,
+        "column": 52
+      }
+    },
+    "uid-5": {
+      "start": {
+        "line": 39,
+        "column": 4
+      },
+      "end": {
+        "line": 39,
+        "column": 59
+      }
+    },
+    "uid-6": {
+      "start": {
+        "line": 40,
+        "column": 4
+      },
+      "end": {
+        "line": 40,
+        "column": 42
+      }
+    },
+    "uid-7": {
+      "start": {
+        "line": 41,
+        "column": 4
+      },
+      "end": {
+        "line": 41,
+        "column": 60
+      }
+    },
+    "uid-8": {
+      "start": {
+        "line": 42,
+        "column": 4
+      },
+      "end": {
+        "line": 42,
+        "column": 63
+      }
+    },
+    "uid-9": {
+      "start": {
+        "line": 43,
+        "column": 4
+      },
+      "end": {
+        "line": 43,
+        "column": 52
+      }
+    },
+    "uid-10": {
+      "start": {
+        "line": 44,
+        "column": 4
+      },
+      "end": {
+        "line": 44,
+        "column": 64
+      }
+    },
+    "uid-11": {
+      "start": {
+        "line": 45,
+        "column": 4
+      },
+      "end": {
+        "line": 45,
+        "column": 42
+      }
+    },
+    "uid-12": {
+      "start": {
+        "line": 46,
+        "column": 4
+      },
+      "end": {
+        "line": 50,
+        "column": 16
+      }
+    },
+    "uid-13": {
+      "start": {
+        "line": 47,
+        "column": 6
+      },
+      "end": {
+        "line": 47,
+        "column": 57
+      }
+    },
+    "uid-14": {
+      "start": {
+        "line": 48,
+        "column": 6
+      },
+      "end": {
+        "line": 48,
+        "column": 61
+      }
+    },
+    "uid-15": {
+      "start": {
+        "line": 49,
+        "column": 6
+      },
+      "end": {
+        "line": 49,
+        "column": 57
+      }
+    },
+    "uid-16": {
+      "start": {
+        "line": 51,
+        "column": 4
+      },
+      "end": {
+        "line": 51,
+        "column": 42
+      }
+    },
+    "uid-17": {
+      "start": {
+        "line": 52,
+        "column": 4
+      },
+      "end": {
+        "line": 52,
+        "column": 57
+      }
+    },
+    "uid-18": {
+      "start": {
+        "line": 53,
+        "column": 4
+      },
+      "end": {
+        "line": 53,
+        "column": 56
+      }
+    },
+    "uid-19": {
+      "start": {
+        "line": 54,
+        "column": 4
+      },
+      "end": {
+        "line": 54,
+        "column": 65
+      }
+    },
+    "uid-20": {
+      "start": {
+        "line": 55,
+        "column": 4
+      },
+      "end": {
+        "line": 55,
+        "column": 60
+      }
+    }
+  }
+}

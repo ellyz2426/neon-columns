@@ -1,0 +1,58 @@
+<panel>
+  <style>
+    .root {
+      flex-direction: column;
+      align-items: center;
+      padding: 16;
+      gap: 10;
+      background-color: rgba(0, 10, 21, 0.95);
+      border-radius: 12;
+      border-color: #00ffff;
+      border-width: 2;
+      width: 400;
+    }
+    .title { font-size: 28; color: #00ffff; }
+    .subtitle { font-size: 13; color: #888888; }
+    .spacer { height: 8; }
+    .diff-row { flex-direction: row; gap: 8; }
+    .btn-mode {
+      font-size: 18; color: #00ffff;
+      background-color: #002233; padding: 10;
+      border-radius: 8; border-width: 1; border-color: #00ffff;
+      width: 220; text-align: center;
+    }
+    .btn-diff {
+      font-size: 12; color: #888888;
+      background-color: #001a22; padding: 6;
+      border-radius: 6; border-width: 1; border-color: #333344;
+      width: 80; text-align: center;
+    }
+    .btn {
+      font-size: 15; color: #00ccaa;
+      background-color: #001a22; padding: 8;
+      border-radius: 6; border-width: 1; border-color: #004444;
+      width: 220; text-align: center;
+    }
+  </style>
+  <container class="root">
+    <text class="title">NEON COLUMNS</text>
+    <text class="subtitle">Falling Gem Puzzle</text>
+    <text class="subtitle" name="best-score">Best: 0</text>
+    <container class="spacer"></container>
+    <text class="btn-mode" name="btn-classic">Classic</text>
+    <text class="btn-mode" name="btn-speed">Speed (120s)</text>
+    <text class="btn-mode" name="btn-zen">Zen</text>
+    <text class="btn-mode" name="btn-challenge">Challenge</text>
+    <container class="spacer"></container>
+    <container class="diff-row">
+      <text class="btn-diff" name="diff-easy">Easy</text>
+      <text class="btn-diff" name="diff-medium">Medium</text>
+      <text class="btn-diff" name="diff-hard">Hard</text>
+    </container>
+    <container class="spacer"></container>
+    <text class="btn" name="btn-settings">Settings</text>
+    <text class="btn" name="btn-stats">Statistics</text>
+    <text class="btn" name="btn-achievements">Achievements</text>
+    <text class="btn" name="btn-tutorial">How to Play</text>
+  </container>
+</panel>

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "workspaceRoot": "/home/hatch/workspace/neon-columns",
+  "pid": 5845,
+  "command": "npm",
+  "args": [
+    "run",
+    "dev:runtime"
+  ],
+  "logPath": "/home/hatch/workspace/neon-columns/.iwsdk/runtime/logs/dev-1785007872468.log",
+  "scriptName": "dev:runtime",
+  "port": 5173,
+  "openBrowser": false,
+  "createdAt": "2026-07-25T19:31:17.234Z"
+}

@@ -1,0 +1,39 @@
+<panel>
+  <style>
+    .root {
+      flex-direction: column; align-items: center; padding: 16; gap: 8;
+      background-color: rgba(0, 10, 21, 0.95);
+      border-radius: 12; border-color: #00ffff; border-width: 2; width: 380;
+    }
+    .title { font-size: 20; color: #00ffff; }
+    .row { flex-direction: row; justify-content: space-between; width: 280; }
+    .lbl { font-size: 14; color: #aaaacc; }
+    .toggle { font-size: 14; color: #00ffff; }
+    .section { font-size: 14; color: #888888; }
+    .scheme-row { flex-direction: row; gap: 8; }
+    .scheme {
+      font-size: 12; background-color: #001a22; padding: 6;
+      border-radius: 4; border-width: 1; border-color: #333344;
+    }
+    .btn { font-size: 14; color: #888888; background-color: #001a22; padding: 6; border-radius: 6; border-color: #333344; border-width: 1; width: 120; text-align: center; }
+  </style>
+  <container class="root">
+    <text class="title">SETTINGS</text>
+    <container class="row">
+      <text class="lbl">Sound Effects</text>
+      <text class="toggle" name="btn-sound">ON</text>
+    </container>
+    <container class="row">
+      <text class="lbl">Music</text>
+      <text class="toggle" name="btn-music">ON</text>
+    </container>
+    <text class="section">Color Scheme</text>
+    <container class="scheme-row">
+      <text class="scheme" name="scheme-cyan" style="color: #00ffff; border-color: #00ffff;">Cyan</text>
+      <text class="scheme" name="scheme-green" style="color: #00ff88;">Green</text>
+      <text class="scheme" name="scheme-magenta" style="color: #ff00ff;">Magenta</text>
+      <text class="scheme" name="scheme-gold" style="color: #ffcc00;">Gold</text>
+    </container>
+    <text class="btn" name="btn-close-settings">Close</text>
+  </container>
+</panel>

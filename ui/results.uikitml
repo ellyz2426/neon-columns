@@ -1,0 +1,36 @@
+<panel>
+  <style>
+    .root {
+      flex-direction: column; align-items: center; padding: 16; gap: 8;
+      background-color: rgba(0, 10, 21, 0.95);
+      border-radius: 12; border-color: #00ffff; border-width: 2; width: 380;
+    }
+    .title { font-size: 24; color: #00ffff; }
+    .score-lbl { font-size: 12; color: #888888; }
+    .score { font-size: 36; color: #ffcc00; }
+    .stats-row { flex-direction: row; gap: 20; }
+    .col { flex-direction: column; align-items: center; }
+    .lbl { font-size: 10; color: #666688; }
+    .val-g { font-size: 18; color: #00ff88; }
+    .val-p { font-size: 18; color: #ff00ff; }
+    .val-c { font-size: 18; color: #00ffff; }
+    .val-o { font-size: 18; color: #ffaa00; }
+    .stars { font-size: 20; color: #ffcc00; }
+    .btn-main { font-size: 16; color: #00ffff; background-color: #002233; padding: 8; border-radius: 6; border-color: #00ffff; border-width: 1; width: 180; text-align: center; }
+    .btn { font-size: 16; color: #888888; background-color: #001a22; padding: 8; border-radius: 6; border-color: #333344; border-width: 1; width: 180; text-align: center; }
+  </style>
+  <container class="root">
+    <text class="title">GAME OVER</text>
+    <text class="score-lbl">Final Score</text>
+    <text class="score" name="final-score">0</text>
+    <container class="stats-row">
+      <container class="col"><text class="lbl">Level</text><text class="val-g" name="r-level">1</text></container>
+      <container class="col"><text class="lbl">Lines</text><text class="val-p" name="r-lines">0</text></container>
+      <container class="col"><text class="lbl">Gems</text><text class="val-c" name="r-gems">0</text></container>
+      <container class="col"><text class="lbl">Chain</text><text class="val-o" name="r-chain">0</text></container>
+    </container>
+    <text class="stars" name="r-stars">***</text>
+    <text class="btn-main" name="btn-retry">Play Again</text>
+    <text class="btn" name="btn-menu">Main Menu</text>
+  </container>
+</panel>

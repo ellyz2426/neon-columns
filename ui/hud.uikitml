@@ -1,0 +1,44 @@
+<panel>
+  <style>
+    .root {
+      flex-direction: column;
+      align-items: center;
+      padding: 10;
+      background-color: rgba(10, 10, 26, 0.9);
+      border-radius: 8;
+      border-color: #00ffff;
+      border-width: 1;
+      width: 380;
+    }
+    .row { flex-direction: row; justify-content: space-between; width: 100%; }
+    .col { flex-direction: column; align-items: center; }
+    .lbl { font-size: 10; color: #666688; }
+    .val { font-size: 22; color: #00ffff; }
+    .val-g { font-size: 22; color: #00ff88; }
+    .val-p { font-size: 22; color: #ff00ff; }
+    .info { font-size: 10; color: #888888; }
+    .chain { font-size: 10; color: #ffaa00; }
+    .info-row { flex-direction: row; justify-content: space-between; width: 100%; margin-top: 4; }
+  </style>
+  <container class="root">
+    <container class="row">
+      <container class="col">
+        <text class="lbl">SCORE</text>
+        <text class="val" name="score">0</text>
+      </container>
+      <container class="col">
+        <text class="lbl">LEVEL</text>
+        <text class="val-g" name="level">1</text>
+      </container>
+      <container class="col">
+        <text class="lbl">LINES</text>
+        <text class="val-p" name="lines">0</text>
+      </container>
+    </container>
+    <container class="info-row">
+      <text class="info" name="mode-info">Classic - Medium</text>
+      <text class="info" name="timer-info"></text>
+      <text class="chain" name="chain-info"></text>
+    </container>
+  </container>
+</panel>

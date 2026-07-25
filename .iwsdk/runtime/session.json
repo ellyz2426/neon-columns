@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "sessionId": "d71ec95a-a4c5-46b5-b610-05cd8c487a02",
+  "workspaceRoot": "/home/hatch/workspace/neon-columns",
+  "pid": 5845,
+  "port": 5173,
+  "localUrl": "http://localhost:5173/",
+  "networkUrls": [
+    "http://198.19.0.2:5173/"
+  ],
+  "aiMode": "agent",
+  "browser": {
+    "status": "connected",
+    "connected": true,
+    "commandReady": false,
+    "connectedClientCount": 1,
+    "lastTransitionAt": "2026-07-25T19:32:09.045Z",
+    "lastBridgeConnectedAt": "2026-07-25T19:32:09.045Z",
+    "lastCommandReadyAt": "2026-07-25T19:31:28.373Z"
+  },
+  "registeredAt": "2026-07-25T19:31:14.747Z",
+  "updatedAt": "2026-07-25T19:32:09.051Z"
+}
